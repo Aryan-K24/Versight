@@ -1,0 +1,16 @@
+# Exclude legacy Streamlit app, training scripts, docs, and archives from Vercel function bundle
+app.py
+train_model.py
+prepare_data.py
+gradient_descent_optimizer.py
+run_app.bat
+Versight_Standalone_App/
+*.zip
+docs/
+*.md
+*.docx
+.streamlit/
+.devcontainer/
+data/curated_training_dataset.csv
+__pycache__/
+*.pyc

@@ -1,0 +1,16 @@
+[project]
+name = "versight"
+version = "2.0.0"
+description = "Versight — E-Commerce Review Authenticity Engine, True Rating Deflator & Aspect-Based Failure Diagnostics"
+requires-python = ">=3.12"
+dependencies = [
+    "flask>=3.0",
+    "pandas>=2.0",
+    "scikit-learn>=1.3",
+    "joblib>=1.3",
+    "numpy>=1.24",
+    "requests>=2.28",
+]
+
+[tool.vercel]
+entrypoint = "server:app"
