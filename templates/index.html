@@ -547,6 +547,7 @@
       .input-box-wrapper { flex-direction: column; }
     }
   </style>
+  <link rel="stylesheet" href="{{ url_for('static', filename='versight/graphite.css') }}">
 </head>
 <body>
 
@@ -561,10 +562,10 @@
         </div>
       </div>
       <nav class="nav-tabs">
-        <button class="nav-btn active" onclick="switchNav('url-tab')">🔗 Live URL Auditor</button>
-        <button class="nav-btn" onclick="switchNav('paste-tab')">📝 Direct Review Paste</button>
-        <button class="nav-btn" onclick="switchNav('catalog-tab')">🏪 Storefront & Catalog</button>
-        <button class="nav-btn" onclick="switchNav('metrics-tab')">🧠 Model Studio & Viva</button>
+        <button class="nav-btn active" onclick="switchNav('url-tab')"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M10 14a5 5 0 0 0 7 0l4-4a5 5 0 0 0-7-7l-2 2M14 10a5 5 0 0 0-7 0l-4 4a5 5 0 0 0 7 7l2-2"/></svg> Live URL Auditor</button>
+        <button class="nav-btn" onclick="switchNav('paste-tab')"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M5 3h14v18H5zM9 8h6m-6 4h6m-6 4h4"/></svg> Direct Review Paste</button>
+        <button class="nav-btn" onclick="switchNav('catalog-tab')"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M3 9 5 3h14l2 6q-2 6-6 1-3 5-6 0-4 5-6-1m2 4v8h14v-8m-9 8v-6h4v6"/></svg> Storefront & Catalog</button>
+        <button class="nav-btn" onclick="switchNav('metrics-tab')"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M5 5h14v14H5zM9 9h6v6H9zM9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3"/></svg> Model Studio & Viva</button>
       </nav>
     </div>
   </header>
@@ -574,25 +575,53 @@
     <!-- MODE 1: LIVE E-COMMERCE URL AUDITOR -->
     <section id="url-tab" class="tab-content active">
       <div class="hero-card">
-        <h2 class="hero-title"><span>🔍</span> Live E-Commerce Product URL Auditor</h2>
-        <p class="hero-subtitle">Direct, unblocked real-time scraping: connects directly to Amazon, reads official store ratings & audits genuine vs manipulated customer reviews.</p>
-
-        <div class="presets-label">⚡ Quick Benchmark Test Presets:</div>
-        <div class="presets-row">
-          <button class="preset-pill" onclick="loadPreset('thinkbook')">💻 Lenovo ThinkBook 16 (4.0★ Amazon)</button>
-          <button class="preset-pill" onclick="loadPreset('lenovo')">💻 Lenovo IdeaPad Slim 3 (3.8★ Amazon)</button>
-          <button class="preset-pill" onclick="loadPreset('macbook')">💻 Apple MacBook Air 15 (4.6★ Amazon)</button>
-          <button class="preset-pill" onclick="loadPreset('iphone')">📱 Apple iPhone 17 (4.7★ Amazon)</button>
-          <button class="preset-pill" onclick="loadPreset('galaxy')">💻 Galaxy Book4 (4.4★ Amazon)</button>
-          <button class="preset-pill" onclick="loadPreset('earbuds')">🎧 Earbuds Benchmark (4.5★)</button>
-        </div>
+        <div class="stage"><div class="entry"><div class="headline"><h2 class="hero-title"><small>Live E-Commerce</small>Product<br>URL Auditor<em>.</em></h2>
+        <p class="hero-subtitle">Direct, unblocked real-time scraping: connects directly to Amazon, reads official store ratings & audits genuine vs manipulated customer reviews.</p></div>
 
         <div class="input-box-wrapper">
-          <input type="text" id="urlInput" class="url-input" placeholder="Paste any Amazon product link or ASIN (e.g. https://www.amazon.in/dp/B0GRHZDJBJ)...">
+          <input type="text" id="urlInput" aria-label="Amazon product URL or ASIN" class="url-input" placeholder="Paste any Amazon product link or ASIN (e.g. https://www.amazon.in/dp/B0GRHZDJBJ)...">
           <button id="btnAuditUrl" class="btn-audit" onclick="runUrlAudit()">
             <span>🚀</span> Audit Product URL & Diagnose
           </button>
+        </div></div><div class="visual" aria-hidden="true">
+<svg viewBox="0 0 520 470" class="reticle" fill="none">
+<circle cx="260" cy="235" r="188" stroke="#a7a7b1" stroke-opacity=".29" stroke-dasharray="2 6"/>
+<circle cx="260" cy="235" r="206" stroke="#eef0e7" stroke-opacity=".16"/>
+<path d="M28 235H490M260 13V458" stroke="#d6d8ca" stroke-dasharray="3 8" opacity=".22"/>
+<path d="M38 79V57h22m400 0h22v22m0 312v22h-22M60 413H38v-22" stroke="#ff434c" stroke-width="2"/>
+<g stroke="#cacad1" opacity=".54"><path d="M462.0 235.0l-10.0 -0.0"/><path d="M461.7 245.6l-5.0 -0.3"/><path d="M460.9 256.1l-5.0 -0.5"/><path d="M459.5 266.6l-4.9 -0.8"/><path d="M457.6 277.0l-4.9 -1.0"/><path d="M455.1 287.3l-9.7 -2.6"/><path d="M312.3 430.1l-2.6 -9.7"/><path d="M302.0 432.6l-1.0 -4.9"/><path d="M291.6 434.5l-0.8 -4.9"/><path d="M281.1 435.9l-0.5 -5.0"/><path d="M270.6 436.7l-0.3 -5.0"/><path d="M260.0 437.0l-0.0 -10.0"/><path d="M249.4 436.7l0.3 -5.0"/><path d="M238.9 435.9l0.5 -5.0"/><path d="M228.4 434.5l0.8 -4.9"/><path d="M218.0 432.6l1.0 -4.9"/><path d="M207.7 430.1l2.6 -9.7"/><path d="M64.9 287.3l9.7 -2.6"/><path d="M62.4 277.0l4.9 -1.0"/><path d="M60.5 266.6l4.9 -0.8"/><path d="M59.1 256.1l5.0 -0.5"/><path d="M58.3 245.6l5.0 -0.3"/><path d="M58.0 235.0l10.0 -0.0"/><path d="M58.3 224.4l5.0 0.3"/><path d="M59.1 213.9l5.0 0.5"/><path d="M60.5 203.4l4.9 0.8"/><path d="M62.4 193.0l4.9 1.0"/><path d="M64.9 182.7l9.7 2.6"/><path d="M207.7 39.9l2.6 9.7"/><path d="M218.0 37.4l1.0 4.9"/><path d="M228.4 35.5l0.8 4.9"/><path d="M238.9 34.1l0.5 5.0"/><path d="M249.4 33.3l0.3 5.0"/><path d="M260.0 33.0l0.0 10.0"/><path d="M270.6 33.3l-0.3 5.0"/><path d="M281.1 34.1l-0.5 5.0"/><path d="M291.6 35.5l-0.8 4.9"/><path d="M302.0 37.4l-1.0 4.9"/><path d="M312.3 39.9l-2.6 9.7"/><path d="M455.1 182.7l-9.7 2.6"/><path d="M457.6 193.0l-4.9 1.0"/><path d="M459.5 203.4l-4.9 0.8"/><path d="M460.9 213.9l-5.0 0.5"/><path d="M461.7 224.4l-5.0 0.3"/></g></svg><img id="productVisual" alt="" width="1000" height="1000" fetchpriority="high">
+<script>
+(() => {
+  const image = document.getElementById('productVisual');
+  const devices = ['camera', 'watch', 'laptop', 'phones'];
+  const assetRoot = {{ url_for('static', filename='versight/') | tojson }};
+  const storageKey = 'versight.lastVisual';
+  let next;
+  try {
+    const previous = localStorage.getItem(storageKey);
+    next = devices[(devices.indexOf(previous) + 1) % devices.length];
+    localStorage.setItem(storageKey, next);
+  } catch {
+    next = devices[Math.floor(Math.random() * devices.length)];
+  }
+  image.onerror = () => {
+    image.onerror = null;
+    image.src = assetRoot + 'phones.webp';
+  };
+  image.dataset.device = next;
+  image.src = assetRoot + next + '.webp';
+})();
+</script><noscript><img src="{{ url_for('static', filename='versight/phones.webp') }}" alt=""></noscript><svg class="marks" viewBox="0 0 520 470" fill="none" stroke="#ff434c"><path d="M335 141l46-46h70M154 329l-38 38H53" stroke-width=".9"/><g fill="#ff434c"><circle cx="335" cy="141" r="3"/><circle cx="154" cy="329" r="3"/></g><circle cx="335" cy="141" r="8"/><circle cx="154" cy="329" r="8"/><path d="M446 90h5v5M53 362h5v5" /></svg></div></div><div class="presets-label"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M14 2 4 14h7l-1 8 10-13h-7Z"/></svg> Quick Benchmark Test Presets</div>
+        <div class="presets-row">
+          <button class="preset-pill" onclick="loadPreset('thinkbook')"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M4 5h16v12H4zM4 17l-2 3h20l-2-3"/></svg><span>Lenovo ThinkBook 16<small><b>4.0 ★</b> Amazon</small></span></button>
+          <button class="preset-pill" onclick="loadPreset('lenovo')"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M4 5h16v12H4zM4 17l-2 3h20l-2-3"/></svg><span>Lenovo IdeaPad Slim 3<small><b>3.8 ★</b> Amazon</small></span></button>
+          <button class="preset-pill" onclick="loadPreset('macbook')"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M4 5h16v12H4zM4 17l-2 3h20l-2-3"/></svg><span>Apple MacBook Air 15<small><b>4.6 ★</b> Amazon</small></span></button>
+          <button class="preset-pill" onclick="loadPreset('iphone')"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M7 2h10q2 0 2 2v16q0 2-2 2H7q-2 0-2-2V4q0-2 2-2M10 18h4"/></svg><span>Apple iPhone 17<small><b>4.7 ★</b> Amazon</small></span></button>
+          <button class="preset-pill" onclick="loadPreset('galaxy')"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M4 5h16v12H4zM4 17l-2 3h20l-2-3"/></svg><span>Galaxy Book4<small><b>4.4 ★</b> Amazon</small></span></button>
+          <button class="preset-pill" onclick="loadPreset('earbuds')"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M3 16v-4a9 9 0 0 1 18 0v4M3 13h5v8H5q-2 0-2-2ZM21 13h-5v8h3q2 0 2-2Z"/></svg><span>Earbuds Benchmark<small><b>4.5 ★</b></small></span></button>
         </div>
+
+
       </div>
 
       <!-- SPINNER -->
@@ -603,8 +632,8 @@
 
       <!-- AUDIT RESULTS -->
       <div id="urlResults" class="result-section">
-        <div class="prod-header">
-          <h3 id="resProdTitle" class="prod-title">📦 Product Title</h3>
+        <div class="prod-header"><div class="report-label">Audit report</div>
+          <h3 id="resProdTitle" class="prod-title">Product Title</h3>
           <div class="badges-row">
             <span id="resSource" class="badge green">Live Amazon Storefront</span>
             <span id="resAsin" class="badge">ASIN: B0...</span>
@@ -615,22 +644,22 @@
         <!-- 4 HERO CARDS -->
         <div class="metrics-grid">
           <div class="metric-card">
-            <div class="mc-label">Advertised Given Rating</div>
+            <div class="mc-label">Store rating</div>
             <div id="mcAdvRating" class="mc-value" style="color: #60a5fa;">3.80 ★</div>
-            <div class="mc-desc">Listed on Amazon store</div>
+            <div class="mc-desc">Listed on Amazon</div>
           </div>
           <div class="metric-card">
-            <div class="mc-label">Actual Genuine Rating</div>
+            <div class="mc-label">Filtered rating</div>
             <div id="mcGenRating" class="mc-value" style="color: #34d399;">4.00 ★</div>
-            <div class="mc-desc">Calculated from verified organic reviews</div>
+            <div class="mc-desc">After review filtering</div>
           </div>
           <div class="metric-card">
-            <div class="mc-label">Rating Inflation Delta</div>
+            <div class="mc-label">Rating gap</div>
             <div id="mcDelta" class="mc-value" style="color: #f59e0b;">+0.00 ★</div>
             <div id="mcDeltaPct" class="mc-desc">No inflation detected</div>
           </div>
           <div class="metric-card">
-            <div class="mc-label">Trust Assessment</div>
+            <div class="mc-label">Trust grade</div>
             <div id="mcGrade" class="mc-value" style="font-size: 26px;">Grade A</div>
             <div id="mcFakePct" class="mc-desc">0% Suspicious Reviews Flagged</div>
           </div>
@@ -638,16 +667,16 @@
 
         <!-- VERDICT BANNER -->
         <div id="resBanner" class="diag-banner good">
-          <span>✅</span>
+          <span class="status-icon" aria-hidden="true"></span>
           <span id="resBannerText">Verified reviews indicate consistent day-to-day performance.</span>
         </div>
 
         <!-- SUB TABS -->
         <div class="sub-tabs">
-          <button class="sub-tab-btn active" onclick="switchSubTab('sub-failures')">🚨 Why This Product Fails</button>
-          <button class="sub-tab-btn" onclick="switchSubTab('sub-pros-cons')">⚖️ Authentic Pros & Cons</button>
-          <button class="sub-tab-btn" onclick="switchSubTab('sub-scorecard')">📊 Aspect Scorecard (0-100)</button>
-          <button class="sub-tab-btn" onclick="switchSubTab('sub-reviews')">💬 Inspected Customer Reviews</button>
+          <button class="sub-tab-btn active" onclick="switchSubTab('sub-failures')">Reported issues</button>
+          <button class="sub-tab-btn" onclick="switchSubTab('sub-pros-cons')">Pros &amp; cons</button>
+          <button class="sub-tab-btn" onclick="switchSubTab('sub-scorecard')">Scorecard</button>
+          <button class="sub-tab-btn" onclick="switchSubTab('sub-reviews')">Customer reviews</button>
         </div>
 
         <!-- SUB TAB 1: FAILURES -->
@@ -659,11 +688,11 @@
         <div id="sub-pros-cons" class="sub-content">
           <div class="pros-cons-grid">
             <div class="pc-col">
-              <h4>🟢 Authentic Pros (Verified Genuine Praise)</h4>
+              <h4>What buyers liked</h4>
               <div id="prosList"></div>
             </div>
             <div class="pc-col">
-              <h4>🔴 Authentic Cons (Real Customer Limitations)</h4>
+              <h4>What buyers disliked</h4>
               <div id="consList"></div>
             </div>
           </div>
@@ -806,7 +835,8 @@
       document.querySelectorAll('.tab-content').forEach(el => el.classList.remove('active'));
       document.querySelectorAll('.nav-btn').forEach(el => el.classList.remove('active'));
       document.getElementById(tabId).classList.add('active');
-      event.target.classList.add('active');
+      const tabIndex = Array.from(document.querySelectorAll('.tab-content')).indexOf(document.getElementById(tabId));
+      document.querySelectorAll('.nav-btn')[tabIndex].classList.add('active');
       if (tabId === 'catalog-tab') loadCatalogData();
     }
 
@@ -863,38 +893,38 @@
       const c = document.getElementById(targetContainerId);
       c.style.display = 'block';
 
-      document.getElementById('resProdTitle').textContent = '📦 ' + data.product_title;
+      document.getElementById('resProdTitle').textContent = data.product_title;
       document.getElementById('resSource').textContent = data.source;
       document.getElementById('resAsin').textContent = 'ASIN: ' + data.asin;
-      document.getElementById('resRevCount').textContent = data.total_reviews + ' Real Reviews Audited';
+      document.getElementById('resRevCount').textContent = data.total_reviews + ' reviews analysed';
 
       document.getElementById('mcAdvRating').textContent = Number(data.displayed_rating).toFixed(2) + ' ★';
       document.getElementById('mcGenRating').textContent = Number(data.authentic_rating).toFixed(2) + ' ★';
-      
+
       const delta = Number(data.inflation_delta);
       const deltaEl = document.getElementById('mcDelta');
       const deltaPctEl = document.getElementById('mcDeltaPct');
       if (delta > 0) {
         deltaEl.textContent = '+' + delta.toFixed(2) + ' ★';
-        deltaEl.style.color = '#f43f5e';
+        deltaEl.classList.add('inflated');
         deltaPctEl.textContent = 'Inflated by ' + data.inflation_pct + '%';
       } else {
         deltaEl.textContent = delta.toFixed(2) + ' ★';
-        deltaEl.style.color = '#10b981';
-        deltaPctEl.textContent = 'Authentic - No inflation';
+        deltaEl.classList.remove('inflated');
+        deltaPctEl.textContent = 'No inflation detected';
       }
 
       document.getElementById('mcGrade').textContent = data.trust_grade;
-      document.getElementById('mcFakePct').textContent = data.fake_pct + '% Suspicious Reviews Flagged';
+      document.getElementById('mcFakePct').textContent = data.fake_pct + '% flagged as suspicious';
 
       const banner = document.getElementById('resBanner');
       const bannerText = document.getElementById('resBannerText');
       if (delta > 0) {
         banner.className = 'diag-banner warn';
-        bannerText.innerHTML = `<strong>⚠️ Rating Inflation Result:</strong> The advertised store rating is <strong>${Number(data.displayed_rating).toFixed(2)}★</strong>, but genuine customer reviews average <strong>${Number(data.authentic_rating).toFixed(2)}★</strong> (inflated by +${delta.toFixed(2)}★).`;
+        bannerText.textContent = 'The store rating is higher than the filtered average.';
       } else {
         banner.className = 'diag-banner good';
-        bannerText.innerHTML = `<strong>✅ Authentic Rating:</strong> The advertised rating (${Number(data.displayed_rating).toFixed(2)}★) matches verified customer feedback with zero significant manipulation.`;
+        bannerText.textContent = 'The filtered average meets or exceeds the store rating.';
       }
 
       // 1. Failure Modes
@@ -902,18 +932,18 @@
       fList.innerHTML = '';
       const modes = (data.aspect_analysis && data.aspect_analysis.failure_modes) || [];
       if (modes.length === 0) {
-        fList.innerHTML = '<div style="color: #34d399; font-size: 14px; padding: 12px; grid-column: span 2;">✅ No recurrent hardware breakdowns detected in analyzed customer reviews.</div>';
+        fList.innerHTML = '<div style="color: #34d399; font-size: 14px; padding: 12px; grid-column: 1 / -1;">No recurrent hardware breakdowns detected in analyzed customer reviews.</div>';
       } else {
         modes.forEach(m => {
           let quotesHtml = (m.evidence_quotes || []).map(q => `<div class="proof-quote">★${q.rating} "${q.quote}"</div>`).join('');
           fList.innerHTML += `
-            <div class="fail-card" style="border-left-color: ${m.severity_color || '#f43f5e'};">
+            <div class="fail-card">
               <div class="fc-header">
-                <span class="fc-title">${m.icon} ${m.category}</span>
+                <span class="fc-title">${m.category}</span>
                 <span class="fc-inc">${m.incidence_pct}% Incidence</span>
               </div>
-              <div class="fc-cause"><strong>What Happens:</strong> ${m.root_cause_summary}</div>
-              <div style="font-size: 11px; font-weight: 700; color: #94a3b8; text-transform: uppercase;">Verified Customer Proof:</div>
+              <div class="fc-cause">${m.root_cause_summary}</div>
+              <div style="font-size: 11px; font-weight: 700; color: #94a3b8; text-transform: uppercase;">Review evidence</div>
               ${quotesHtml}
             </div>
           `;
@@ -935,7 +965,7 @@
           pList.innerHTML += `
             <div class="pro-box">
               <div class="pc-title">
-                <span>${p.icon || '✨'} ${p.aspect_title}</span>
+                <span>${p.aspect_title}</span>
                 <span class="pc-score">+${p.sentiment_score || 90}% Positive</span>
               </div>
               <div class="pc-quote">★${p.rating} "${p.evidence_quote}"</div>
@@ -951,7 +981,7 @@
           cnList.innerHTML += `
             <div class="con-box">
               <div class="pc-title">
-                <span>${c.icon || '⚠️'} ${c.aspect_title}</span>
+                <span>${c.aspect_title}</span>
                 <span class="pc-con-score">${c.impact_level || 'Trade-Off'}</span>
               </div>
               <div class="pc-quote">★${c.rating} "${c.evidence_quote}"</div>
@@ -968,7 +998,7 @@
         if (info.has_data) {
           scList.innerHTML += `
             <div class="sc-item">
-              <div class="sc-info"><span>${info.icon}</span> <span>${title}</span></div>
+              <div class="sc-info"><span>${title}</span></div>
               <div class="sc-score-val">${info.score}/100</div>
             </div>
             <div class="progress-bar-bg" style="margin-bottom: 16px;">
@@ -994,13 +1024,13 @@
           const triggers = (r.triggers && r.triggers.length > 0) ? r.triggers.join(', ') : 'Incentivized review patterns';
           const fraudProb = Math.round((r.suspicious_prob || 0.95) * 100);
           fakeList.innerHTML += `
-            <div class="rev-row suspicious" style="margin-bottom: 14px; border-left: 3px solid #f43f5e; padding: 14px; background: #161f30; border-radius: 8px;">
+            <div class="rev-row suspicious">
               <div style="font-size: 13px; font-weight: 700; color: #f59e0b; margin-bottom: 6px;">
                 ★ ${r.rating}/5 Stars <span style="color: #64748b; font-weight: 400;">| Fraud Probability:</span> <span style="color: #f43f5e;">${fraudProb}% Suspicious</span>
               </div>
               <div class="rev-text" style="font-size: 13px; color: #cbd5e1; line-height: 1.5; margin-bottom: 8px;">"${r.review_text}"</div>
-              <div style="font-size: 11px; color: #f87171; background: rgba(244, 63, 94, 0.1); padding: 4px 8px; border-radius: 4px; display: inline-block;">
-                🚨 Deceptive cues detected: <strong>${triggers}</strong>
+              <div class="cue">
+                Deceptive cues detected: <strong>${triggers}</strong>
               </div>
             </div>
           `;
@@ -1008,7 +1038,7 @@
           realCount++;
           const authScore = Math.round((r.authenticity_score || 0.85) * 100);
           realList.innerHTML += `
-            <div class="rev-row genuine" style="margin-bottom: 14px; border-left: 3px solid #10b981; padding: 14px; background: #161f30; border-radius: 8px;">
+            <div class="rev-row genuine">
               <div style="font-size: 13px; font-weight: 700; color: #f59e0b; margin-bottom: 6px;">
                 ★ ${r.rating}/5 Stars <span style="color: #64748b; font-weight: 400;">| Authenticity Score:</span> <span style="color: #34d399;">${authScore}% Genuine</span>
               </div>
@@ -1018,17 +1048,20 @@
         }
       });
 
-      document.getElementById('realReviewsHeader').innerHTML = `<span>🟢</span> Verified Real Customer Reviews (${realCount} Reviews)`;
-      document.getElementById('fakeReviewsHeader').innerHTML = `<span>🔴</span> Filtered Fake / Manipulated Reviews (${fakeCount} Reviews)`;
+      document.getElementById('realReviewsHeader').innerHTML = `Unflagged reviews (${realCount})`;
+      document.getElementById('fakeReviewsHeader').innerHTML = `Flagged reviews (${fakeCount})`;
 
-      if (realCount === 0) realList.innerHTML = '<div style="color: #94a3b8; font-size: 13px; padding: 10px;">No verified organic reviews found.</div>';
-      if (fakeCount === 0) fakeList.innerHTML = '<div style="color: #34d399; font-size: 13px; padding: 10px;">✅ Zero fake reviews detected! All audited reviews are authentic.</div>';
+      if (realCount === 0) realList.innerHTML = '<div style="color: #94a3b8; font-size: 13px; padding: 10px;">No unflagged reviews.</div>';
+      if (fakeCount === 0) fakeList.innerHTML = '<div style="color: #34d399; font-size: 13px; padding: 10px;">No reviews were flagged.</div>';
+      requestAnimationFrame(() => {
+        if (c.getClientRects().length) c.scrollIntoView({block: 'start'});
+      });
     }
 
     function loadPasteSample() {
       document.getElementById('pasteTitle').value = 'Samsung Galaxy Book4 (15.6-inch Core i5, Gray)';
       document.getElementById('pasteStoreRating').value = '4.4';
-      document.getElementById('pasteText').value = 
+      document.getElementById('pasteText').value =
 `5.0 | The laptop is slim, lightweight, and easy to carry around. Fast charging is a big advantage and helps reduce downtime during work. After more than a month of daily usage, including browsing, office work, video calls, media consumption, and light multitasking, the performance has been smooth and reliable. The build quality feels premium for the price range, and the overall user experience has been good.
 
 5.0 | value for money product, good battery life, fast charging ,good display definetly go for it amazing laptop
